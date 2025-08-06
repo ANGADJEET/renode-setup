@@ -48,7 +48,7 @@ This guide explains how to run the template projects using Renode and Jupyter No
 
 ## 2. Use the Provided Notebook
 - Open `main.ipynb` for your corresponding board (e.g., STM32F476G-DISCO, STM32H753ZI).
-- Update the paths for the `.elf` and `.repl` files in "writefile" block in main.ipynb to match your build output one example repl and elf file is also provided in the assets for each board.
+- Update the paths for the `.elf` and `.repl` files in "writefile" block in main.ipynb to match your build output. Apart from this, one example repl and elf file is also provided in the assets for each board.
 
 ## 3. Run the Notebook
 - Execute the cells in `main.ipynb` to start Renode and run your firmware.
