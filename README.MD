@@ -66,3 +66,10 @@ This guide explains how to run the template projects using Renode and Jupyter No
 - The output should be visible in the corresponding log file as described in `script.resc` and in the notebook output.
 
 ---
+## 6. webservice
+- To run the webservice we can just up the frontend using npm run dev then up flask docker server using docker run -d --name flask-server -p 5000:5000 --network emulator-network -v shared-data:/shared -v /var/run/docker.sock:/var/run/docker.sock -e DOCKER_HOST=unix:///var/run/docker.sock -e http_proxy='http://username:password@lps5.gnb.st.com:8080' -e https_proxy='http://username:password@lps5.gnb.st.com:8080' flask-server.
+
+after this you can just add the respective files on the frontend and see the response on docker desktop or inspect element.
+
+
+
